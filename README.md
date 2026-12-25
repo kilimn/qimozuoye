@@ -3,9 +3,7 @@
 参照 [小米商城官网](https://www.mi.com/shop) 首页手写的静态页面，原生 HTML + CSS + JavaScript 实现，无框架、无构建工具、无后端，双击 `index.html` 即可运行。
 
 在线访问：<https://kilimn.github.io/qimozuoye/>
-
-![页面预览](preview.png)
-
+z
 ---
 
 ## 一、运行方式
